@@ -1,0 +1,5 @@
+DROP TABLE IF EXISTS post_likes;
+DROP TABLE IF EXISTS refresh_tokens;
+DROP TABLE IF EXISTS posts;
+DROP TABLE IF EXISTS users;
+
